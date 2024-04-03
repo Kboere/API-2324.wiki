@@ -14,3 +14,6 @@ Ik heb ervoor gekozen om te focussen op een aantal features. in de tabel hierond
 | Page transition API |
 
 # ✏️ Schetsen
+
+![schets1](https://github.com/Kboere/API-2324/assets/112857604/8b875f0f-7e6b-4d21-ae09-67da1ec9f770)
+
