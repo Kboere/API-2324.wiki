@@ -1,1 +1,16 @@
-test
+# 👾 Idee 👾
+CineGram is een app waarbij gebruikers in staat zijn om foto's en video's van films die ze hebben gezien te delen met hun volgers. Het stelt gebruikers ook in staat om posts van andere gebruikers te bekijken, leuk te vinden en te delen. Zoeken naar andere films kun je ook doen en een special watchlist in je eigen profiel kun je ook aanmaken.
+
+## 🎯 Welke functies wil ik aan werken?
+Ik heb ervoor gekozen om te focussen op een aantal features. in de tabel hieronder kun je ze bekijken:
+
+| Features | 
+| ----------- | 
+| Inladen van Movie API | 
+| Toevoegen van eigen film (DB)  |
+| Loading skeleton |
+| Wat als internet het niet doet? |
+| Push notifications API |
+| Page transition API |
+
+# ✏️ Schetsen
