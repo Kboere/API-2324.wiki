@@ -84,6 +84,7 @@ app.post('/', async (req, res) => {
 Deze week zal ik de feedback niet meer kunnen toepassen maar heb nog wel wat fixes die ik anders had willen doen:
 
 - Push notificaties werkend maken. 
+- registreren van gebruikers
 - nog meer CSS effecten
 - werken met GSAP
 - Andere web api gebruiken
