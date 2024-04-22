@@ -13,7 +13,7 @@
 ### 🗓️ Week 3
 - [🏁 Week 3 | continue](https://github.com/Kboere/API-2324/wiki/week3-continue)
 
-### 🗓️ Week 3
+### 🗓️ Week 4
 - [🏁 Week 4 | continue](https://github.com/Kboere/API-2324/wiki/week4-continue)
 
 
