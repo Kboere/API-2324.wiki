@@ -5,7 +5,7 @@ De laatste week op kleine details en gekke dingen toe te voegen is aangebroken. 
 |Welke dag? | Wat heb ik gedaan?|
 |----------|-----------|
 |Monday 22/04 | <ul><li>Bookmark functie werkend met DB</li><li>ReadMe updaten</li><li>Stijling van icons en tekst</li></ul> |
-|Tuesday 23/04 | <ul><li>Toevoegen van bookmark functie V1</li><li>Toevoegen pop-ups van poster</li><li>Proberen live te zetten</li></ul> |
+|Tuesday 23/04 | <ul><li>Hier wat gedaan vandaag </li></ul> |
 
 ## ✅ Wat werkte goed of waar kwam ik tegen aan?
 Waar ik al 2 weken tegen aan zat te hikken (misschien beetje overdreven) was de bookmark functie werken krijgen die bij de "ingelogde user hoort. Via de localStorage  was het mij vrijdag wel gelukt, maar dan slaat het dus niet op elke apparaat op en dat wilde ik wel werkend krijgen. Met hulp van Cyd en Declan is mij dit ook gelukt. Het ging mij eerst vooral om de logica die ik aar niet begreep maar kreeg toevallig een idee van hoe ik het kon oplossen.
