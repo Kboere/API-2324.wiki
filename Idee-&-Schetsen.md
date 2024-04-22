@@ -7,11 +7,12 @@ Ik heb ervoor gekozen om te focussen op een aantal features. in de tabel hierond
 | Features | 
 | ----------- | 
 | Inladen van Movie API | 
-| Toevoegen van eigen film (DB)  |
-| Loading skeleton |
-| Wat als internet het niet doet? |
-| Push notifications API |
-| Page transition API |
+| Database connecten |
+| "Liken" van film naar account (DB) |
+| Login systeem maken |
+| search pagina + details pop-up |
+| Account pagina met opgelsagen films |
+| PWA van website maken (service worker) |
 
 # ✏️ Schetsen
 
