@@ -3,7 +3,7 @@ In deze eerste week van het vak "API" zijn we begonnen op dinsdag omdat we maand
 - ExpressJS
 - EJS (templating engine)
 - MongoDB (Opslaan van gebruiker)
-- Vite
+- TMDB (movie poster api)
 
 Vrijdag zouden we feedback krijgen aan de hand van ons idee, maar doordat ik naar het ziekenhuis moest kon ik hier niet bij zijn. Dit heb ik op de volgende maandag wel ingehaald bij Declan.
 
