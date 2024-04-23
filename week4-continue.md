@@ -4,11 +4,13 @@ De laatste week op kleine details en gekke dingen toe te voegen is aangebroken. 
 ## ⚙️ Week planning
 |Welke dag? | Wat heb ik gedaan?|
 |----------|-----------|
-|Monday 22/04 | <ul><li>Bookmark functie werkend met DB</li><li>ReadMe updaten</li><li>Stijling van icons en tekst</li></ul> |
-|Tuesday 23/04 | <ul><li>Hier wat gedaan vandaag </li></ul> |
+| Monday 22/04 | <ul><li>Bookmark functie werkend met DB</li><li>ReadMe updaten</li><li>Stijling van icons en tekst</li></ul> |
+| Tuesday 23/04 | <ul><li>Web share api fixen</li><li>laatste documentatie dingetjes</li></ul> |
 
 ## ✅ Wat werkte goed of waar kwam ik tegen aan?
 Waar ik al 2 weken tegen aan zat te hikken (misschien beetje overdreven) was de bookmark functie werken krijgen die bij de "ingelogde user hoort. Via de localStorage  was het mij vrijdag wel gelukt, maar dan slaat het dus niet op elke apparaat op en dat wilde ik wel werkend krijgen. Met hulp van Cyd en Declan is mij dit ook gelukt. Het ging mij eerst vooral om de logica die ik aar niet begreep maar kreeg toevallig een idee van hoe ik het kon oplossen.
+
+Op de laatste dag ben ik ook nog bezig geweest met de web share api. Dit was eigenlijk verrassend makkelijk en werkte voor in mijn pwa heel goed. de chrome browser waarop ik sit support het niet.
 
 Code waar ik dan bijvoorbeeld trots op ben is:
 
@@ -75,6 +77,41 @@ app.post('/', async (req, res) => {
     res.status(500).json({ error: 'Failed to process request' });
   }
 });
+```
+
+Web share api:
+```JS
+const sharePoster = document.querySelectorAll('.movie-info-head h2');
+const imgPoster = document.querySelectorAll('.movie-poster img');
+const sharing = document.querySelectorAll('.bxs-share');
+
+// Check if Web Share API is supported
+if (navigator.share) {
+  sharing.forEach((share, index) => {
+    share.addEventListener('click', async () => {
+      try {
+        const title = sharePoster[index].textContent;
+        const url = imgPoster[index].src;
+
+        await navigator.share({
+          title: title,
+          text: 'Check out this movie!',
+          url: url,
+        });
+      } catch (error) {
+        console.error('Error sharing:', error);
+      }
+    });
+  });
+} else {
+  sharing.forEach((share, index) => {
+    share.addEventListener('click', async () => {
+      // Display a message to the user alert
+      alert('Web Share API is not supported in your browser');
+    });
+  });
+
+}
 ```
 
 ### **Dingen die ik heb geleerd deze week:**
